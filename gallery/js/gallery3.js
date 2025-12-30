@@ -2,58 +2,42 @@ const images = [
   {
     src: "../img/galeriAnadolu1.webp",
     bgSrc: "../img/galeriAnadolu1.webp",
-    name: "Yoga & Pilates",
-    location: "Esneklik ve Denge",
-    description: "Zihin ve beden uyumu",
+    
   },
   {
     src: "../img/galeriAnadolu2.webp",
     bgSrc: "../img/galeriAnadolu2.webp",
-    name: "Germe Egzersizleri",
-    location: "Esneklik Çalışması",
-    description: "Sakatlık önleme ve toparlanma",
+    
   },
   {
     src: "../img/galeriAnadolu3.webp",
     bgSrc: "../img/galeriAnadolu3.webp",
-    name: "Core Antrenmanı",
-    location: "Gövde Kuvvetlendirme",
-    description: "Güçlü bir merkez, güçlü bir vücut",
+    
   },
   {
     src: "../img/galeriAnadolu4.webp",
     bgSrc: "../img/galeriAnadolu4.webp",
-    name: "Fonksiyonel Antrenman",
-    location: "Tüm Vücut Çalışması",
-    description: "Dayanıklılık ve güç",
+   
   },
   {
     src: "../img/galeriAnadolu5.webp",
     bgSrc: "../img/galeriAnadolu5.webp",
-    name: "Kardiyo",
-    location: "Kalp Sağlığı",
-    description: "Enerji ve yağ yakımı",
+    
   },
   {
     src: "../img/galeriAnadolu6.webp",
     bgSrc: "../img/galeriAnadolu6.webp",
-    name: "Ağırlık Antrenmanı",
-    location: "Kas Gelişimi",
-    description: "Güçlü kaslar",
+    
   },
   {
     src: "../img/galeriAnadolu7.webp",
     bgSrc: "../img/galeriAnadolu7.webp",
-    name: "Gruplarla Egzersiz",
-    location: "Motivasyon",
-    description: "Birlikte daha güçlü",
+    
   },
   {
     src: "../img/galeriAnadolu8.webp",
     bgSrc: "../img/galeriAnadolu8.webp",
-    name: "Dinlenme ve Esneme",
-    location: "Toparlanma",
-    description: "Vücudu yenile",
+    
   },
 ];
 
