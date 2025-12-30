@@ -2,23 +2,17 @@ const images = [
   {
     src: "../img/galeriKampüs1.webp",
     bgSrc: "../img/galeriKampüs1.webp",
-    name: "Grup Antrenmanları",
-    location: "Motivasyon ve Enerji",
-    description: "Birlikte daha güçlüyüz",
+    
   },
   {
     src: "../img/galeriKampüs2.webp",
     bgSrc: "../img/galeriKampüs2.webp",
-    name: "Kişisel Antrenman",
-    location: "Özel Programlar",
-    description: "Size özel fitness deneyimi",
+    
   },
   {
     src: "../img/galeriKampüs3.webp",
     bgSrc: "../img/galeriKampüs3.webp",
-    name: "Ekipmanlar",
-    location: "Modern Cihazlar",
-    description: "En yeni fitness teknolojisi",
+    
   },
 ];
 
