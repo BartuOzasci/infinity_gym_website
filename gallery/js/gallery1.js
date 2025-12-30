@@ -2,23 +2,17 @@ const images = [
   {
     src: "../img/galeriCapella1.webp",
     bgSrc: "../img/galeriCapella1.webp",
-    name: "Kuvvet Antrenmanı",
-    location: "Ağırlık Çalışmaları",
-    description: "Güçlü kaslar, sağlıklı yaşam",
+   
   },
   {
     src: "../img/galeriCapella2.webp",
     bgSrc: "../img/galeriCapella2.webp",
-    name: "Fonksiyonel Fitness",
-    location: "Crossfit & TRX",
-    description: "Her hareket bir adım daha güçlü",
+    
   },
   {
     src: "../img/galeriCapella3.webp",
     bgSrc: "../img/galeriCapella3.webp",
-    name: "Kardio Egzersizleri",
-    location: "Kondisyon Çalışması",
-    description: "Dayanıklılık ve performans",
+    
   },
 ];
 
