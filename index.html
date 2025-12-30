@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Infinity Gym - HepDahaFazlası</title>
+    <meta
+      name="description"
+      content="FitLife Gym ile potansiyelinizi keşfedin. Modern ekipmanlar ve profesyonel eğitmenler."
+    />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Roboto:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img
+              src="img/infinityLogo.webp"
+              alt="Infinity Gym Logo"
+              height="65"
+            />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Menüyü Aç"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Ana Sayfa</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="templates/about.html">Hakkımızda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="templates/shops.html">Şubeler</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="templates/contact.html">İletişim</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section id="home" class="hero-slider position-relative">
+      <div
+        id="heroCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="2"
+          ></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="img/kapak1.910Z.png"
+              class="d-block w-100"
+              alt="Spor Salonu 1"
+            />
+            <div class="carousel-overlay"></div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img/kapak2.618Z.png"
+              class="d-block w-100"
+              alt="Spor Salonu 2"
+            />
+            <div class="carousel-overlay"></div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img/kapak3.908Z.png"
+              class="d-block w-100"
+              alt="Spor Salonu 3"
+            />
+            <div class="carousel-overlay"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="typewriter-container">
+        <h1 class="display-1 fw-bold">
+          <span id="typewriter-text"></span>
+          <span class="typewriter-cursor">|</span>
+        </h1>
+      </div>
+    </section>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <section id="services" class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2
+            class="display-4 fw-bold"
+            style="font-family: 'Oswald', sans-serif"
+          >
+            ŞUBELERİMİZ
+          </h2>
+          <p class="text-muted">Sınırlarını zorlaman için en iyi alanlar.</p>
+        </div>
+
+        <div class="row justify-content-center gap-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="poster-card">
+              <div class="poster">
+                <img src="img/capella.webp" alt="Fitness" />
+              </div>
+
+              <div class="card-center-text">CAPELLA ŞUBE</div>
+
+              <div class="details">
+                <h1>CAPELLA</h1>
+                <h2>
+                  Capella Park, Büyükdere mahallesi, Gençlik bulvarı, Büyükdere,
+                  Adaklı Sk. No:6-H, 26040 Odunpazarı/Eskişehir
+                </h2>
+
+                <div class="tags">
+                  <span class="tag">Kardiyo</span>
+                  <span class="tag">Ağırlık</span>
+                  <span class="tag">Grup Dersi</span>
+                </div>
+
+                <p class="desc">
+                  <a
+                    href="tel:+905323849326"
+                    class="text-decoration-none text-white"
+                  >
+                    <i class="fas fa-phone me-2" style="color: #93c572"></i>
+                    +90 (532) 384 93 26
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="poster-card">
+              <div class="poster">
+                <img src="img/bağlar.webp" alt="Pilates" />
+              </div>
+
+              <div class="card-center-text">ANADOLU ŞUBE</div>
+
+              <div class="details">
+                <h1>BAĞLAR</h1>
+                <h2>
+                  Bahçelievler, Fulya Sk NO:27/A, 26170 Tepebaşı/Eskişehir
+                </h2>
+
+                <div class="tags">
+                  <span class="tag">Kardiyo</span>
+                  <span class="tag">Ağırlık</span>
+                  <span class="tag">Grup Dersi</span>
+                </div>
+
+                <p class="desc">
+                  <a
+                    href="tel:+905323849326"
+                    class="text-decoration-none text-white"
+                  >
+                    <i class="fas fa-phone me-2" style="color: #93c572"></i> +90
+                    (532) 384 93 26
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="poster-card">
+              <div class="poster">
+                <img src="img/kampüs.webp" alt="CrossFit" />
+              </div>
+
+              <div class="card-center-text">KAMPÜS ŞUBE</div>
+
+              <div class="details">
+                <h1>KAMPÜS</h1>
+                <h2>
+                  Yenibağlar, Tolunay Sk. No:18 D:B, 26000 Tepebaşı/Eskişehir
+                </h2>
+
+                <div class="tags">
+                  <span class="tag">Kardiyo</span>
+                  <span class="tag">Ağırlık</span>
+                  <span class="tag">Grup Dersi</span>
+                </div>
+
+                <p class="desc">
+                  <a
+                    href="tel:+905325198399"
+                    class="text-decoration-none text-white"
+                  >
+                    <i class="fas fa-phone me-2" style="color: #93c572"></i> +90
+                    (532) 519 83 99
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      id="motivation"
+      class="motivation-section position-relative overflow-hidden"
+    >
+      <div class="big-bg-text">MOTIVATION</div>
+
+      <div class="container position-relative z-2">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-5 mb-lg-0">
+            <div class="media-composition">
+              <div class="video-frame">
+                <video
+                  class="img-fluid main-media"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  poster="img/kapak4.376Z.png"
+                >
+                  <source src="img/videoInfinityy.mp4" type="video/mp4" />
+                  Tarayıcınız bu videoyu oynatamıyor.
+                </video>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 offset-lg-1">
+            <h4 class="text-custom fw-bold letter-spacing-2">SINIRLARI AŞ</h4>
+            <h2
+              class="display-4 fw-bold text-white mb-4"
+              style="font-family: 'Oswald', sans-serif"
+            >
+              DÜNÜNÜ <span class="text-outline">YENMEK</span> İÇİN BUGÜN BAŞLA.
+            </h2>
+
+            <p class="text-white-50 mb-4 lead">
+              Vücudun, zihninin inandığı her şeyi yapabilir. Infinity Gym'de
+              sadece ağırlık kaldırmıyoruz, karakter inşa ediyoruz.
+            </p>
+
+            <ul class="list-unstyled text-white mb-4">
+              <li class="mb-2">
+                <i class="fas fa-check-circle text-custom me-2"></i>
+                Kişiselleştirilmiş Programlar
+              </li>
+              <li class="mb-2">
+                <i class="fas fa-check-circle text-custom me-2"></i> İleri
+                Seviye Ekipmanlar
+              </li>
+              <li class="mb-2">
+                <i class="fas fa-check-circle text-custom me-2"></i> 7/24
+                Motivasyon
+              </li>
+            </ul>
+
+            <a href="tel:+905323849326" class="btn btn-custom px-4 py-3"
+              >BİZİMLE İLETİŞİME GEÇ</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="parallax-section d-flex align-items-center justify-content-center text-center"
+    >
+      <div class="parallax-overlay"></div>
+
+      <div class="container position-relative z-2">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <h2
+              class="display-3 fw-bold text-white mb-3"
+              style="font-family: 'Oswald', sans-serif"
+            >
+              MAZERET YOK, <span style="color: #93c572">SONUÇ</span> VAR.
+            </h2>
+            <p class="lead text-white-50 mb-4 fs-4">
+              Hedeflerine giden yolda durmak yok. En iyi versiyonunu yaratmaya
+              bugün başla.
+            </p>
+            <a
+              href="templates/contact.html"
+              class="btn btn-outline-light btn-lg px-5 py-3 rounded-0 fw-bold"
+              style="letter-spacing: 2px"
+            >
+              BİZE KATIL
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="trainers" class="py-5 bg-white">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2
+            class="display-4 fw-bold text-dark"
+            style="font-family: 'Oswald', sans-serif"
+          >
+            UZMAN KADROMUZ
+          </h2>
+          <p class="text-grey-50">
+            Hedeflerine ulaşman için seni bekleyen profesyoneller.
+          </p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-4 col-md-6 mb-5 d-flex justify-content-center">
+            <div class="simple-trainer-card">
+              <div class="trainer-img-placeholder">
+                <!-- Basit SVG silüet ikonu -->
+                <svg
+                  width="80"
+                  height="80"
+                  viewBox="0 0 80 80"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <circle cx="40" cy="28" r="16" fill="#d1d5db" />
+                  <rect
+                    x="16"
+                    y="48"
+                    width="48"
+                    height="20"
+                    rx="10"
+                    fill="#d1d5db"
+                  />
+                </svg>
+              </div>
+              <div class="trainer-name-simple">Halil SAYINER</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="features"
+      class="py-5 position-relative"
+      style="background-color: #3a3a3a"
+    >
+      <div class="container py-4">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-8">
+            <h2
+              class="display-5 fw-bold text-white mb-3"
+              style="font-family: 'Oswald', sans-serif"
+            >
+              NEDEN <span style="color: #000000">INFINITY</span>
+              <span style="color: #93c572">GYM?</span>
+            </h2>
+            <p class="text-white-50 lead">
+              Sadece bir spor salonu değil, potansiyelinizin zirvesine ulaşmanız
+              için tasarlanmış bir yaşam alanı.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="feature-box text-center">
+              <div class="icon-wrapper mb-4">
+                <i class="fas fa-dumbbell"></i>
+              </div>
+              <h4 class="text-white fw-bold mb-3">PREMIUM EKİPMAN</h4>
+              <p class="text-white-50 small">
+                Dünya standartlarında, biyomekanik açıdan kusursuz makinelerle
+                sakatlanma riskini azaltın, verimi maksimize edin.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="feature-box text-center">
+              <div class="icon-wrapper mb-4">
+                <i class="fas fa-apple-alt"></i>
+              </div>
+              <h4 class="text-white fw-bold mb-3">BESLENME KOÇLUĞU</h4>
+              <p class="text-white-50 small">
+                Sadece antrenman yetmez. Metabolizmanıza ve hedeflerinize uygun,
+                sürdürülebilir beslenme planlarıyla sonuç alın.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="feature-box text-center">
+              <div class="icon-wrapper mb-4">
+                <i class="fas fa-shower"></i>
+              </div>
+              <h4 class="text-white fw-bold mb-3">KONFOR & HİJYEN</h4>
+              <p class="text-white-50 small">
+                Antrenman sonrası tazelenmeniz için spa standartlarında duş
+                alanları, kilitli dolaplar ve yüksek hijyen garantisi.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="feature-box text-center">
+              <div class="icon-wrapper mb-4">
+                <i class="fas fa-fingerprint"></i>
+              </div>
+              <h4 class="text-white fw-bold mb-3">SİZE ÖZEL PROGRAM</h4>
+              <p class="text-white-50 small">
+                Kalıplaşmış listeler yok. Vücut analizinize ve yaşam tarzınıza
+                göre %100 size özel hazırlanmış yol haritası.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="partner-section">
+      <div class="partner-slider-container">
+        <div class="partner-slider-track">
+          <div class="partner-slide">
+            <img src="img/slider1.png" alt="Brand 1" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider2.webp" alt="Brand 2" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider3.png" alt="Brand 3" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider4.png" alt="Brand 4" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider5.webp" alt="Brand 5" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider6.png" alt="Brand 6" />
+          </div>
+
+          <div class="partner-slide">
+            <img src="img/slider1.png" alt="Brand 1" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider2.webp" alt="Brand 2" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider3.png" alt="Brand 3" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider4.png" alt="Brand 4" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider5.webp" alt="Brand 5" />
+          </div>
+          <div class="partner-slide">
+            <img src="img/slider6.png" alt="Brand 6" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer-section text-center text-white">
+      <div class="container py-5">
+        <div
+          class="footer-logos mb-4 d-flex justify-content-center align-items-center gap-3"
+        >
+          <img
+            src="img/capellaFooter.webp"
+            class="footer-logo-mini"
+            alt="Logo 1"
+          />
+        </div>
+
+        <div class="contact-info mb-4">
+          <p class="fs-5 mb-2">
+            <i class="fas fa-phone-alt text-custom me-2"></i>
+            <a href="tel:+905323849326" class="text-white text-decoration-none">
+              +90 532 384 93 26</a
+            >
+          </p>
+          <p class="fs-5 text-white-50">
+            <i class="fas fa-map-marker-alt text-custom me-2"></i>
+            Capella Park, Büyükdere mahallesi, Gençlik bulvarı, Büyükdere,
+            Adaklı Sk. No:6-H, 26040 Odunpazarı/Eskişehir
+          </p>
+        </div>
+
+        <hr
+          class="footer-divider mx-auto my-4"
+          style="width: 50px; border-color: #93c572"
+        />
+
+        <div class="opening-hours">
+          <h5
+            class="fw-bold mb-3"
+            style="font-family: 'Oswald', sans-serif; letter-spacing: 1px"
+          >
+            ÇALIŞMA SAATLERİ
+          </h5>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-4">
+              <ul class="list-unstyled text-white-50">
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Hafta İçi:</span>
+                  <span class="text-white">08:00 - 23:00</span>
+                </li>
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Cumartesi:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+                <li class="d-flex justify-content-between px-5">
+                  <span>Pazar:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container py-5">
+        <div
+          class="footer-logos mb-4 d-flex justify-content-center align-items-center gap-3"
+        >
+          <img
+            src="img/anadoluFooter.webp"
+            class="footer-logo-mini"
+            alt="Logo 2"
+          />
+        </div>
+
+        <div class="contact-info mb-4">
+          <p class="fs-5 mb-2">
+            <i class="fas fa-phone-alt text-custom me-2"></i>
+            <a href="tel:+905323849326" class="text-white text-decoration-none"
+              >+90 532 384 93 26</a
+            >
+          </p>
+          <p class="fs-5 text-white-50">
+            <i class="fas fa-map-marker-alt text-custom me-2"></i>
+            Bahçelievler, Fulya Sk NO:27/A, 26170 Tepebaşı/Eskişehir
+          </p>
+        </div>
+
+        <hr
+          class="footer-divider mx-auto my-4"
+          style="width: 50px; border-color: #93c572"
+        />
+
+        <div class="opening-hours">
+          <h5
+            class="fw-bold mb-3"
+            style="font-family: 'Oswald', sans-serif; letter-spacing: 1px"
+          >
+            ÇALIŞMA SAATLERİ
+          </h5>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-4">
+              <ul class="list-unstyled text-white-50">
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Hafta İçi:</span>
+                  <span class="text-white">08:00 - 23:00</span>
+                </li>
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Cumartesi:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+                <li class="d-flex justify-content-between px-5">
+                  <span>Pazar:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container py-5">
+        <div
+          class="footer-logos mb-4 d-flex justify-content-center align-items-center gap-3"
+        >
+          <img
+            src="img/kampüsFooter.webp"
+            class="footer-logo-mini"
+            alt="Logo 1"
+          />
+        </div>
+
+        <div class="contact-info mb-4">
+          <p class="fs-5 mb-2">
+            <i class="fas fa-phone-alt text-custom me-2"></i>
+            <a href="tel:+905325198399" class="text-white text-decoration-none"
+              >+90 532 519 83 99</a
+            >
+          </p>
+          <p class="fs-5 text-white-50">
+            <i class="fas fa-map-marker-alt text-custom me-2"></i>
+            Yenibağlar, Tolunay Sk. No:18 D:B, 26000 Tepebaşı/Eskişehir
+          </p>
+        </div>
+
+        <hr
+          class="footer-divider mx-auto my-4"
+          style="width: 50px; border-color: #93c572"
+        />
+
+        <div class="opening-hours">
+          <h5
+            class="fw-bold mb-3"
+            style="font-family: 'Oswald', sans-serif; letter-spacing: 1px"
+          >
+            ÇALIŞMA SAATLERİ
+          </h5>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-4">
+              <ul class="list-unstyled text-white-50">
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Hafta İçi:</span>
+                  <span class="text-white">08:00 - 23:00</span>
+                </li>
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Cumartesi:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+                <li class="d-flex justify-content-between px-5">
+                  <span>Pazar:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright-bar py-3">
+        <div class="container">
+          <p class="mb-0 small text-white-50">
+            &copy; 2025 <span style="color: #ffffff">INFINITY</span>
+            <span style="color: #93c572">GYM</span>. Tüm Hakları Saklıdır.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/script.js"></script>
+    <script src="js/typewriter.js"></script>
+  </body>
+</html>

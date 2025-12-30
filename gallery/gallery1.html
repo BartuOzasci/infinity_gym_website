@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capella Şubesi - Infinity Gym</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/gallery.css" />
+  </head>
+  <body>
+    <div class="app">
+      <a href="../templates/shops.html" class="back-button">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path
+            d="M19 12H5M5 12L12 19M5 12L12 5"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </a>
+
+      <div class="cardList">
+        <button class="cardList__btn btn btn--left">
+          <div class="icon">
+            <svg><use xlink:href="#arrow-left"></use></svg>
+          </div>
+        </button>
+
+        <div class="cards__wrapper">
+          <div class="card current--card">
+            <div class="card__image">
+              <img src="../img/galeriCapella1.webp" alt="Capella 1" />
+            </div>
+          </div>
+          <div class="card next--card">
+            <div class="card__image">
+              <img src="../img/galeriCapella2.webp" alt="Capella 2" />
+            </div>
+          </div>
+          <div class="card previous--card">
+            <div class="card__image">
+              <img src="../img/galeriCapella3.webp" alt="Capella 3" />
+            </div>
+          </div>
+        </div>
+
+        <button class="cardList__btn btn btn--right">
+          <div class="icon">
+            <svg><use xlink:href="#arrow-right"></use></svg>
+          </div>
+        </button>
+      </div>
+
+      <div class="infoList">
+        <div class="info__wrapper">
+          <div class="info current--info">
+            <h1 class="text name">Kuvvet Antrenmanı</h1>
+            <h4 class="text location">Ağırlık Çalışmaları</h4>
+            <p class="text description">Güçlü kaslar, sağlıklı yaşam</p>
+          </div>
+
+          <div class="info next--info">
+            <h1 class="text name">Fonksiyonel Fitness</h1>
+            <h4 class="text location">Crossfit & TRX</h4>
+            <p class="text description">Her hareket bir adım daha güçlü</p>
+          </div>
+
+          <div class="info previous--info">
+            <h1 class="text name">Kardio Egzersizleri</h1>
+            <h4 class="text location">Kondisyon Çalışması</h4>
+            <p class="text description">Dayanıklılık ve performans</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="app__bg">
+        <div class="app__bg__image current--image">
+          <img src="../img/galeriCapella1.webp" alt="Capella 1" />
+        </div>
+        <div class="app__bg__image next--image">
+          <img src="../img/galeriCapella2.webp" alt="Capella 2" />
+        </div>
+        <div class="app__bg__image previous--image">
+          <img src="../img/galeriCapella3.webp" alt="Capella 3" />
+        </div>
+      </div>
+    </div>
+
+    <div class="loading__wrapper">
+      <div class="loader--text">Yükleniyor...</div>
+      <div class="loader">
+        <span></span>
+      </div>
+    </div>
+
+    <svg class="icons" style="display: none">
+      <symbol
+        id="arrow-left"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 512 512"
+      >
+        <polyline
+          points="328 112 184 256 328 400"
+          style="
+            fill: none;
+            stroke: #fff;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            stroke-width: 48px;
+          "
+        />
+      </symbol>
+      <symbol
+        id="arrow-right"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 512 512"
+      >
+        <polyline
+          points="184 112 328 256 184 400"
+          style="
+            fill: none;
+            stroke: #fff;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            stroke-width: 48px;
+          "
+        />
+      </symbol>
+    </svg>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="js/gallery1.js"></script>
+  </body>
+</html>

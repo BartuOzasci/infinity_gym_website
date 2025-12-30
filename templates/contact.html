@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>İletişim - Infinity Gym</title>
+    <meta
+      name="description"
+      content="Infinity Gym ile iletişime geçin. Sorularınız için bizimle iletişime geçebilirsiniz."
+    />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Roboto:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <style>
+      /* Contact Page - Navbar Sabit Padding */
+      .navbar {
+        padding: 10px 0 !important;
+      }
+
+      .navbar.scrolled {
+        padding: 10px 0 !important;
+      }
+
+      /* Contact Page Specific Styles */
+      .contact-hero {
+        position: relative;
+        height: 60vh;
+        min-height: 400px;
+        background: linear-gradient(
+            135deg,
+            rgba(147, 197, 114, 0.9),
+            rgba(0, 0, 0, 0.8)
+          ),
+          url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920")
+            center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 76px;
+      }
+
+      .contact-hero-content {
+        text-align: center;
+        z-index: 2;
+      }
+
+      .contact-hero h1 {
+        font-family: "Oswald", sans-serif;
+        letter-spacing: 5px;
+        text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+        animation: fadeInDown 1s ease-in-out;
+      }
+
+      .hero-underline {
+        width: 100px;
+        height: 4px;
+        background: #93c572;
+        margin: 20px auto;
+        border-radius: 2px;
+        animation: expandWidth 1s ease-in-out;
+      }
+
+      @keyframes fadeInDown {
+        from {
+          opacity: 0;
+          transform: translateY(-50px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes expandWidth {
+        from {
+          width: 0;
+        }
+        to {
+          width: 100px;
+        }
+      }
+
+      .contact-section {
+        padding: 80px 0;
+        background: #f8f9fa;
+      }
+
+      .contact-info-box {
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 40px;
+        height: 100%;
+        border: 2px solid #e0e0e0;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      }
+
+      .contact-info-box:hover {
+        border-color: #93c572;
+        box-shadow: 0 10px 30px rgba(147, 197, 114, 0.3);
+        transform: translateY(-5px);
+      }
+
+      .contact-info-item {
+        display: flex;
+        align-items: start;
+        margin-bottom: 30px;
+        padding: 20px;
+        background: rgba(147, 197, 114, 0.08);
+        border-radius: 15px;
+        border-left: 4px solid #93c572;
+        transition: all 0.3s ease;
+      }
+
+      .contact-info-item:hover {
+        background: rgba(147, 197, 114, 0.15);
+        transform: translateX(10px);
+      }
+
+      .contact-info-item i {
+        font-size: 28px;
+        color: #93c572;
+        margin-right: 20px;
+        margin-top: 5px;
+        min-width: 40px;
+      }
+
+      .contact-info-item h5 {
+        color: #2d2d2d;
+        font-family: "Oswald", sans-serif;
+        font-size: 18px;
+        margin-bottom: 8px;
+        letter-spacing: 1px;
+      }
+
+      .contact-info-item p,
+      .contact-info-item a {
+        color: #555555;
+        margin: 0;
+        font-size: 15px;
+      }
+
+      .contact-info-item a {
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      .contact-info-item a:hover {
+        color: #93c572;
+      }
+
+      .contact-form-wrapper {
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 50px;
+        border: 2px solid #e0e0e0;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .contact-form-wrapper h2 {
+        color: #2d2d2d;
+        font-family: "Oswald", sans-serif;
+        font-size: 36px;
+        margin-bottom: 30px;
+        letter-spacing: 2px;
+      }
+
+      .form-floating > label {
+        color: #666;
+      }
+
+      .form-control,
+      .form-select {
+        background: #f8f9fa;
+        border: 2px solid #d0d0d0;
+        border-radius: 12px;
+        color: #2d2d2d;
+        padding: 20px 15px;
+        font-size: 15px;
+        transition: all 0.3s ease;
+      }
+
+      .form-select {
+        padding-top: 28px;
+        padding-bottom: 12px;
+      }
+
+      .form-control:focus,
+      .form-select:focus {
+        background: #ffffff;
+        border-color: #93c572;
+        color: #2d2d2d;
+        box-shadow: 0 0 0 0.2rem rgba(147, 197, 114, 0.25);
+      }
+
+      .form-control::placeholder {
+        color: #999;
+      }
+
+      textarea.form-control {
+        min-height: 180px;
+        resize: vertical;
+      }
+
+      .btn-submit {
+        background: linear-gradient(135deg, #93c572, #7fb05a);
+        color: #fff;
+        border: none;
+        padding: 18px 60px;
+        font-size: 18px;
+        font-weight: 600;
+        border-radius: 50px;
+        font-family: "Oswald", sans-serif;
+        letter-spacing: 2px;
+        transition: all 0.3s ease;
+        box-shadow: 0 8px 20px rgba(147, 197, 114, 0.3);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .btn-submit:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 30px rgba(147, 197, 114, 0.5);
+        background: linear-gradient(135deg, #7fb05a, #93c572);
+      }
+
+      .btn-submit:active {
+        transform: translateY(-1px);
+      }
+
+      .btn-submit i {
+        margin-left: 10px;
+        transition: transform 0.3s ease;
+      }
+
+      .btn-submit:hover i {
+        transform: translateX(5px);
+      }
+
+      .map-section {
+        padding: 80px 0;
+        background: #ffffff;
+      }
+
+      .map-container {
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        border: 2px solid #e0e0e0;
+      }
+
+      .map-container iframe {
+        width: 100%;
+        height: 500px;
+        border: none;
+      }
+
+      .social-links {
+        margin-top: 40px;
+      }
+
+      .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        background: rgba(147, 197, 114, 0.1);
+        border: 2px solid rgba(147, 197, 114, 0.3);
+        border-radius: 50%;
+        color: #93c572;
+        font-size: 20px;
+        margin: 0 8px;
+        transition: all 0.3s ease;
+      }
+
+      .social-links a:hover {
+        background: #93c572;
+        color: #fff;
+        transform: translateY(-5px) rotate(360deg);
+        box-shadow: 0 8px 20px rgba(147, 197, 114, 0.4);
+      }
+
+      .section-title {
+        color: #2d2d2d;
+        font-family: "Oswald", sans-serif;
+        font-size: 42px;
+        margin-bottom: 50px;
+        text-align: center;
+        letter-spacing: 3px;
+        position: relative;
+      }
+
+      .section-title::after {
+        content: "";
+        display: block;
+        width: 100px;
+        height: 4px;
+        background: #93c572;
+        margin: 20px auto 0;
+        border-radius: 2px;
+      }
+
+      @media (max-width: 768px) {
+        .contact-hero {
+          height: 50vh;
+          min-height: 300px;
+        }
+
+        .contact-hero h1 {
+          font-size: 2.5rem;
+          letter-spacing: 3px;
+        }
+
+        .hero-underline {
+          width: 80px;
+        }
+
+        .contact-form-wrapper {
+          padding: 30px 20px;
+        }
+
+        .contact-info-box {
+          padding: 30px 20px;
+          margin-bottom: 30px;
+        }
+
+        .section-title {
+          font-size: 32px;
+        }
+
+        .contact-form-wrapper h2 {
+          font-size: 28px;
+        }
+
+        .btn-submit {
+          width: 100%;
+        }
+
+        .map-container iframe {
+          height: 350px;
+        }
+      }
+
+      /* Alert Styles */
+      .alert-success {
+        background: rgba(147, 197, 114, 0.2);
+        border: 2px solid #93c572;
+        color: #93c572;
+        border-radius: 12px;
+      }
+
+      .alert-danger {
+        background: rgba(220, 53, 69, 0.2);
+        border: 2px solid #dc3545;
+        color: #ff6b7a;
+        border-radius: 12px;
+      }
+
+      /* Şubeler Section Dark Boxes */
+      .shops-info-section .contact-info-box {
+        background: #1a1a1a;
+        border: 2px solid #333333;
+      }
+
+      .shops-info-section .contact-info-box:hover {
+        border-color: #93c572;
+        box-shadow: 0 10px 30px rgba(147, 197, 114, 0.4);
+      }
+
+      .shops-info-section .contact-info-box h5 {
+        color: #93c572;
+      }
+
+      .shops-info-section .contact-info-box p,
+      .shops-info-section .contact-info-box a {
+        color: #e0e0e0;
+      }
+
+      .shops-info-section .contact-info-item {
+        background: rgba(147, 197, 114, 0.15);
+      }
+
+      .shops-info-section .contact-info-item:hover {
+        background: rgba(147, 197, 114, 0.25);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">
+            <img
+              src="../img/infinityLogo.webp"
+              alt="Infinity Gym Logo"
+              height="65"
+            />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Menüyü Aç"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">Ana Sayfa</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">Hakkımızda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="shops.html">Şubeler</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >İletişim</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+      <div class="contact-hero-content">
+        <h1 class="display-2 fw-bold text-white">İLETİŞİM</h1>
+        <div class="hero-underline"></div>
+        <p class="lead text-white mt-3">
+          Sorularınız İçin Bizimle İletişime Geçin
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Contact Info -->
+          <div class="col-lg-5">
+            <div class="contact-info-box">
+              <h3
+                class="mb-4"
+                style="
+                  font-family: 'Oswald', sans-serif;
+                  font-size: 32px;
+                  letter-spacing: 2px;
+                  color: #2d2d2d;
+                "
+              >
+                İLETİŞİM BİLGİLERİ
+              </h3>
+
+              <div class="contact-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h5>ADRES</h5>
+                  <p>
+                    Capella Park, Büyükdere mahallesi, Gençlik bulvarı,
+                    Büyükdere, Adaklı Sk. No:6-H, 26040 Odunpazarı/Eskişehir
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                  <h5>TELEFON</h5>
+                  <p>
+                    <a href="tel:+905335335353">+90 (532) 384 93 26</a><br />
+                    <a href="tel:+902161234567">+90 (532) 519 83 99</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <h5>E-POSTA</h5>
+                  <p>
+                    <a href="mailto:info@infinitygym.com"
+                      >info@infinitygym.com</a
+                    ><br />
+                    <a href="mailto:destek@infinitygym.com"
+                      >destek@infinitygym.com</a
+                    >
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <h5>ÇALIŞMA SAATLERİ</h5>
+                  <p>
+                    Hafta İçi: 08:00 - 23:00<br />
+                    Cumartesi: 10:00 - 21:00<br />
+                    Pazar: 10:00 - 21:00
+                  </p>
+                </div>
+              </div>
+
+              <div class="social-links text-center">
+                <a
+                  href="https://facebook.com"
+                  target="_blank"
+                  aria-label="Facebook"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a
+                  href="https://www.instagram.com/infinitygymofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                  target="_blank"
+                  aria-label="Instagram"
+                >
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a
+                  href="https://twitter.com"
+                  target="_blank"
+                  aria-label="Twitter"
+                >
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a
+                  href="https://youtube.com"
+                  target="_blank"
+                  aria-label="YouTube"
+                >
+                  <i class="fab fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-lg-7">
+            <div class="contact-form-wrapper">
+              <h2>MESAJ GÖNDERİN</h2>
+
+              <form
+                id="contactForm"
+                action="https://formspree.io/f/YOUR_FORM_ID"
+                method="POST"
+              >
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="name"
+                        name="name"
+                        placeholder="Adınız Soyadınız"
+                        required
+                      />
+                      <label for="name">
+                        <i class="fas fa-user me-2"></i>Adınız Soyadınız
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="email"
+                        name="email"
+                        placeholder="E-posta Adresiniz"
+                        required
+                      />
+                      <label for="email">
+                        <i class="fas fa-envelope me-2"></i>E-posta Adresiniz
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <input
+                        type="tel"
+                        class="form-control"
+                        id="phone"
+                        name="phone"
+                        placeholder="Telefon Numaranız"
+                      />
+                      <label for="phone">
+                        <i class="fas fa-phone me-2"></i>Telefon Numaranız
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <select
+                        class="form-select"
+                        id="subject"
+                        name="subject"
+                        required
+                      >
+                        <option value="" selected>Konu Seçiniz</option>
+                        <option value="uyelik">Üyelik Bilgisi</option>
+                        <option value="antrenman">Antrenman Programları</option>
+                        <option value="fiyat">Fiyat Bilgisi</option>
+                        <option value="sikayet">Şikayet ve Öneri</option>
+                        <option value="diger">Diğer</option>
+                      </select>
+                      <label for="subject">
+                        <i class="fas fa-tag me-2"></i>Konu
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-floating">
+                      <textarea
+                        class="form-control"
+                        id="message"
+                        name="message"
+                        placeholder="Mesajınız"
+                        required
+                      ></textarea>
+                      <label for="message">
+                        <i class="fas fa-comment-dots me-2"></i>Mesajınız
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div id="formAlert"></div>
+                  </div>
+
+                  <div class="col-12 text-center">
+                    <button type="submit" class="btn-submit">
+                      MESAJ GÖNDER
+                      <i class="fas fa-paper-plane"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section - 3 Şube Haritaları -->
+    <section class="map-section">
+      <div class="container">
+        <h2 class="section-title">KONUMLARIMIZ</h2>
+        <div class="row g-4">
+          <!-- Capella Şubesi Harita -->
+          <div class="col-lg-4 col-md-6">
+            <h4
+              class="text-center mb-3"
+              style="
+                font-family: 'Oswald', sans-serif;
+                letter-spacing: 1px;
+                color: #2d2d2d;
+              "
+            >
+              <i class="fas fa-map-marker-alt" style="color: #93c572"></i>
+              CAPELLA ŞUBESİ
+            </h4>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps?q=INFINITY+GYM+Capella,+Capella+Park,+B%C3%BCy%C3%BCkdere+mahallesi,+Gen%C3%A7lik+bulvar%C4%B1,+Adakl%C4%B1+Sk.+No:6-H,+26040+Odunpazar%C4%B1%2FEski%C5%9Fehir&ll=39.7500228,30.4965209&z=17&output=embed"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                style="border: 0"
+                aria-label="INFINITY GYM Capella Harita"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Kampüs Şubesi Harita -->
+          <div class="col-lg-4 col-md-6">
+            <h4
+              class="text-center mb-3"
+              style="
+                font-family: 'Oswald', sans-serif;
+                letter-spacing: 1px;
+                color: #2d2d2d;
+              "
+            >
+              <i class="fas fa-map-marker-alt" style="color: #93c572"></i>
+              KAMPÜS ŞUBESİ
+            </h4>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps?q=INFINITY+GYM+Kampüs,+Yenibağlar,+Tolunay+Sk.+No:18+D:B,+26000+Tepebaşı%2FEskişehir&ll=39.7856646,30.5070165&z=17&output=embed"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                style="border: 0"
+                aria-label="INFINITY GYM Kampüs Harita"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Anadolu Şubesi Harita -->
+          <div class="col-lg-4 col-md-12">
+            <h4
+              class="text-center mb-3"
+              style="
+                font-family: 'Oswald', sans-serif;
+                letter-spacing: 1px;
+                color: #2d2d2d;
+              "
+            >
+              <i class="fas fa-map-marker-alt" style="color: #93c572"></i>
+              ANADOLU ŞUBESİ
+            </h4>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps?q=INFINITY+GYM+Anadolu,+Bahçelievler,+Fulya+Sk.+No:27,+26170+Tepebaşı%2FEskişehir&ll=39.7893608,30.5140509&z=17&output=embed"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                style="border: 0"
+                aria-label="INFINITY GYM Anadolu Harita"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Şubeler Bilgileri Section -->
+    <section class="shops-info-section py-5" style="background: #f8f9fa">
+      <div class="container">
+        <h2 class="section-title">ŞUBELERİMİZ</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Capella Şubesi -->
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-info-box text-center">
+              <div class="shop-logo-wrapper mb-3">
+                <img
+                  src="../img/capellaFooter.webp"
+                  alt="Capella Logo"
+                  style="height: 80px"
+                />
+              </div>
+              <h4
+                class="mb-4"
+                style="
+                  font-family: 'Oswald', sans-serif;
+                  letter-spacing: 2px;
+                  color: #ffffff;
+                "
+              >
+                CAPELLA ŞUBESİ
+              </h4>
+              <div class="contact-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h5>ADRES</h5>
+                  <p>
+                    Capella Park, Büyükdere , Gençlik bulvarı, No:6-H, 26040
+                    <br />
+                    Odunpazarı/Eskişehir
+                  </p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                  <h5>TELEFON</h5>
+                  <p><a href="tel:+905323849326">+90 (532) 384 93 26</a></p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <h5>ÇALIŞMA SAATLERİ</h5>
+                  <p>
+                    Hafta İçi: 08:00 - 23:00<br />Cumartesi: 10:00 - 21:00<br />Pazar:
+                    10:00 - 20:00
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kampüs Şubesi -->
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-info-box text-center">
+              <div class="shop-logo-wrapper mb-3">
+                <img
+                  src="../img/kampüsFooter.webp"
+                  alt="Kampüs Logo"
+                  style="height: 80px"
+                />
+              </div>
+              <h4
+                class="mb-4"
+                style="
+                  font-family: 'Oswald', sans-serif;
+                  letter-spacing: 2px;
+                  color: #ffffff;
+                "
+              >
+                KAMPÜS ŞUBESİ
+              </h4>
+              <div class="contact-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h5>ADRES</h5>
+                  <p>
+                    Yenibağlar, Tolunay Sk. No:18 D:B, 26000
+                    <br />Tepebaşı/Eskişehir
+                  </p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                  <h5>TELEFON</h5>
+                  <p><a href="tel:+905325198399">+90 532 519 83 99</a></p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <h5>ÇALIŞMA SAATLERİ</h5>
+                  <p>
+                    Hafta İçi: 08:00 - 23:00<br />Cumartesi: 10:00 - 21:00<br />Pazar:
+                    10:00 - 21:00
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Anadolu Şubesi -->
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-info-box text-center">
+              <div class="shop-logo-wrapper mb-3">
+                <img
+                  src="../img/anadoluFooter.webp"
+                  alt="Anadolu Logo"
+                  style="height: 80px"
+                />
+              </div>
+              <h4
+                class="mb-4"
+                style="
+                  font-family: 'Oswald', sans-serif;
+                  letter-spacing: 2px;
+                  color: #ffffff;
+                "
+              >
+                ANADOLU ŞUBESİ
+              </h4>
+              <div class="contact-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h5>ADRES</h5>
+                  <p>
+                    Bahçelievler, Fulya Sk NO:27/A, 26170
+                    <br />Tepebaşı/Eskişehir
+                  </p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                  <h5>TELEFON</h5>
+                  <p><a href="tel:+905323849326"> +90 532 384 93 26</a></p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <h5>ÇALIŞMA SAATLERİ</h5>
+                  <p>
+                    Hafta İçi: 08:00 - 23:00<br />Cumartesi: 10:00 - 21:00<br />Pazar:
+                    10:00 - 20:00
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="footer-section"
+      style="background: #2d2d2d; margin-top: 0; padding: 0"
+    >
+      <div class="copyright-bar py-3">
+        <div class="container">
+          <p class="mb-0 small text-white-50">
+            &copy; 2025 <span style="color: #ffffff">INFINITY</span>
+            <span style="color: #93c572">GYM</span>. Tüm Hakları Saklıdır.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+    <script>
+      // Contact Form Handling
+      const contactForm = document.getElementById("contactForm");
+      const formAlert = document.getElementById("formAlert");
+
+      contactForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        // Form verilerini al
+        const formData = new FormData(contactForm);
+        const data = Object.fromEntries(formData.entries());
+
+        // Burada gerçek bir mail gönderme servisi kullanabilirsiniz
+        // Örneğin: EmailJS, Formspree, veya kendi backend'iniz
+
+        try {
+          // Simüle edilmiş başarılı gönderim
+          formAlert.innerHTML = `
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+              <i class="fas fa-check-circle me-2"></i>
+              <strong>Başarılı!</strong> Mesajınız başarıyla gönderildi. En kısa sürede size dönüş yapacağız.
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+          `;
+
+          // Formu temizle
+          contactForm.reset();
+
+          // 5 saniye sonra mesajı kaldır
+          setTimeout(() => {
+            formAlert.innerHTML = "";
+          }, 5000);
+        } catch (error) {
+          formAlert.innerHTML = `
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+              <i class="fas fa-exclamation-circle me-2"></i>
+              <strong>Hata!</strong> Mesaj gönderilirken bir sorun oluştu. Lütfen tekrar deneyin.
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+          `;
+        }
+      });
+
+      // Input animation
+      const formInputs = document.querySelectorAll(
+        ".form-control, .form-select"
+      );
+      formInputs.forEach((input) => {
+        input.addEventListener("focus", function () {
+          this.parentElement.style.transform = "translateY(-2px)";
+        });
+
+        input.addEventListener("blur", function () {
+          this.parentElement.style.transform = "translateY(0)";
+        });
+      });
+    </script>
+  </body>
+</html>

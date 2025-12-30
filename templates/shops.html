@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Şubelerimiz - Infinity Gym</title>
+    <meta
+      name="description"
+      content="Infinity Gym şubelerimizi keşfedin. Size en yakın şubemizi bulun."
+    />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Roboto:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">
+            <img
+              src="../img/infinityLogo.webp"
+              alt="Infinity Gym Logo"
+              height="65"
+            />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Menüyü Aç"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">Ana Sayfa</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">Hakkımızda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >Şubeler</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">İletişim</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Şubelerimiz Hero Section -->
+    <section class="shops-hero">
+      <div class="shops-hero-overlay"></div>
+      <div class="shops-hero-content">
+        <h1 class="display-2 fw-bold text-white">ŞUBELERİMİZ</h1>
+        <div class="hero-underline"></div>
+        <p class="lead text-white mt-3">Size En Yakın Şubemizi Keşfedin</p>
+      </div>
+    </section>
+
+    <!-- Şube Kartları Section -->
+    <section class="shops-cards-section py-5">
+      <div class="container">
+        <div class="row g-4 justify-content-center">
+          <!-- Capella Şubesi -->
+          <div class="col-lg-4 col-md-6">
+            <div class="shop-card" data-shop="capella">
+              <div class="shop-card-image">
+                <img src="../img/capella.webp" alt="Capella Şubesi" />
+                <div class="shop-card-overlay">
+                  <div class="overlay-icon">
+                    <i class="fas fa-map-marker-alt fa-3x"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="shop-card-content">
+                <div class="shop-logo-wrapper mb-3">
+                  <img
+                    src="../img/capellaFooter.webp"
+                    alt="Capella Logo"
+                    class="shop-logo"
+                  />
+                </div>
+                <h3 class="shop-title">CAPELLA ŞUBESİ</h3>
+                <div class="shop-info">
+                  <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span
+                      >Capella Park, Büyükdere mahallesi, Gençlik bulvarı,
+                      No:6-H, 26040 Odunpazarı/Eskişehir</span
+                    >
+                  </div>
+                  <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+90 532 384 93 26</span>
+                  </div>
+                  <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Hafta İçi: 08:00 - 23:00</span>
+                    <span>Hafta Sonu: 10:00 - 21:00</span>
+                  </div>
+                </div>
+                <a href="../gallery/gallery1.html" class="shop-btn">
+                  <span>GALERİYİ GÖSTER</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kampüs Şubesi -->
+          <div class="col-lg-4 col-md-6">
+            <div class="shop-card" data-shop="kampus">
+              <div class="shop-card-image">
+                <img src="../img/kampüs.webp" alt="Kampüs Şubesi" />
+                <div class="shop-card-overlay">
+                  <div class="overlay-icon">
+                    <i class="fas fa-map-marker-alt fa-3x"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="shop-card-content">
+                <div class="shop-logo-wrapper mb-3">
+                  <img
+                    src="../img/kampüsFooter.webp"
+                    alt="Kampüs Logo"
+                    class="shop-logo"
+                  />
+                </div>
+                <h3 class="shop-title">KAMPÜS ŞUBESİ</h3>
+                <div class="shop-info">
+                  <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span
+                      >Yenibağlar, Tolunay Sk. No:18 D:B, 26000
+                      Tepebaşı/Eskişehir</span
+                    >
+                  </div>
+                  <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+90 532 519 83 99</span>
+                  </div>
+                  <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Hafta İçi: 08:00 - 23:00</span>
+                    <span>Hafta Sonu: 10:00 - 21:00</span>
+                  </div>
+                </div>
+                <a href="../gallery/gallery2.html" class="shop-btn">
+                  <span>GALERİYİ GÖSTER</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Anadolu Şubesi -->
+          <div class="col-lg-4 col-md-6">
+            <div class="shop-card" data-shop="anadolu">
+              <div class="shop-card-image">
+                <img src="../img/bağlar.webp" alt="Anadolu Şubesi" />
+                <div class="shop-card-overlay">
+                  <div class="overlay-icon">
+                    <i class="fas fa-map-marker-alt fa-3x"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="shop-card-content">
+                <div class="shop-logo-wrapper mb-3">
+                  <img
+                    src="../img/anadoluFooter.webp"
+                    alt="Anadolu Logo"
+                    class="shop-logo"
+                  />
+                </div>
+                <h3 class="shop-title">ANADOLU ŞUBESİ</h3>
+                <div class="shop-info">
+                  <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span
+                      >Bahçelievler, Ful Sk NO:27/A, 26170
+                      Tepebaşı/Eskişehir</span
+                    >
+                  </div>
+                  <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+90 532 384 93 26</span>
+                  </div>
+                  <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Hafta İçi: 08:00 - 23:00</span>
+                    <span>Hafta Sonu: 10:00 - 21:00</span>
+                  </div>
+                </div>
+                <a href="../gallery/gallery3.html" class="shop-btn">
+                  <span>GALERİYİ GÖSTER</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer / Şubeler -->
+    <footer class="footer-section text-center text-white">
+      <div class="container py-5">
+        <div
+          class="footer-logos mb-4 d-flex justify-content-center align-items-center gap-3"
+        >
+          <img
+            src="../img/capellaFooter.webp"
+            class="footer-logo-mini"
+            alt="Capella Şubesi"
+          />
+        </div>
+
+        <div class="contact-info mb-4">
+          <p class="fs-5 mb-2">
+            <i class="fas fa-phone-alt text-custom me-2"></i>
+            <a href="tel:+905323849326" class="text-white text-decoration-none"
+              >+90 532 384 93 26</a
+            >
+          </p>
+          <p class="fs-5 text-white-50">
+            <i class="fas fa-map-marker-alt text-custom me-2"></i>
+            Capella Park, Büyükdere mahallesi, Gençlik bulvarı, Büyükdere,
+            Adaklı Sk. No:6-H, 26040 Odunpazarı/Eskişehir
+          </p>
+        </div>
+
+        <hr
+          class="footer-divider mx-auto my-4"
+          style="width: 50px; border-color: #93c572"
+        />
+
+        <div class="opening-hours">
+          <h5
+            class="fw-bold mb-3"
+            style="font-family: 'Oswald', sans-serif; letter-spacing: 1px"
+          >
+            ÇALIŞMA SAATLERİ
+          </h5>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-4">
+              <ul class="list-unstyled text-white-50">
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Hafta İçi:</span>
+                  <span class="text-white">08:00 - 23:00</span>
+                </li>
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Cumartesi:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+                <li class="d-flex justify-content-between px-5">
+                  <span>Pazar:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container py-5">
+        <div
+          class="footer-logos mb-4 d-flex justify-content-center align-items-center gap-3"
+        >
+          <img
+            src="../img/anadoluFooter.webp"
+            class="footer-logo-mini"
+            alt="Anadolu Şubesi"
+          />
+        </div>
+
+        <div class="contact-info mb-4">
+          <p class="fs-5 mb-2">
+            <i class="fas fa-phone-alt text-custom me-2"></i>
+            <a href="tel:+905323849326" class="text-white text-decoration-none"
+              >+90 532 384 93 26</a
+            >
+          </p>
+          <p class="fs-5 text-white-50">
+            <i class="fas fa-map-marker-alt text-custom me-2"></i>
+            Bahçelievler, Fulya Sk NO:27/A, 26170 Tepebaşı/Eskişehir
+          </p>
+        </div>
+
+        <hr
+          class="footer-divider mx-auto my-4"
+          style="width: 50px; border-color: #93c572"
+        />
+
+        <div class="opening-hours">
+          <h5
+            class="fw-bold mb-3"
+            style="font-family: 'Oswald', sans-serif; letter-spacing: 1px"
+          >
+            ÇALIŞMA SAATLERİ
+          </h5>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-4">
+              <ul class="list-unstyled text-white-50">
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Hafta İçi:</span>
+                  <span class="text-white">08:00 - 23:00</span>
+                </li>
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Cumartesi:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+                <li class="d-flex justify-content-between px-5">
+                  <span>Pazar:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container py-5">
+        <div
+          class="footer-logos mb-4 d-flex justify-content-center align-items-center gap-3"
+        >
+          <img
+            src="../img/kampüsFooter.webp"
+            class="footer-logo-mini"
+            alt="Kampüs Şubesi"
+          />
+        </div>
+
+        <div class="contact-info mb-4">
+          <p class="fs-5 mb-2">
+            <i class="fas fa-phone-alt text-custom me-2"></i>
+            <a href="tel:+905325198399" class="text-white text-decoration-none"
+              >+90 532 519 83 99</a
+            >
+          </p>
+          <p class="fs-5 text-white-50">
+            <i class="fas fa-map-marker-alt text-custom me-2"></i>
+            Yenibağlar, Tolunay Sk. No:18 D:B, 26000 Tepebaşı/Eskişehir
+          </p>
+        </div>
+
+        <hr
+          class="footer-divider mx-auto my-4"
+          style="width: 50px; border-color: #93c572"
+        />
+
+        <div class="opening-hours">
+          <h5
+            class="fw-bold mb-3"
+            style="font-family: 'Oswald', sans-serif; letter-spacing: 1px"
+          >
+            ÇALIŞMA SAATLERİ
+          </h5>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-4">
+              <ul class="list-unstyled text-white-50">
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Hafta İçi:</span>
+                  <span class="text-white">08:00 - 23:00</span>
+                </li>
+                <li class="mb-2 d-flex justify-content-between px-5">
+                  <span>Cumartesi:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+                <li class="d-flex justify-content-between px-5">
+                  <span>Pazar:</span>
+                  <span class="text-white">10:00 - 21:00</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright-bar py-3">
+        <div class="container">
+          <p class="mb-0 small text-white-50">
+            &copy; 2025 <span style="color: #ffffff">INFINITY</span>
+            <span style="color: #93c572">GYM</span>. Tüm Hakları Saklıdır.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+  </body>
+</html>
