@@ -1,0 +1,44 @@
+<main id="main" class="relative isolate overflow-hidden pt-28 pb-20 text-white md:pt-36 md:pb-28">
+      <div aria-hidden="true" class="pointer-events-none absolute -top-40 left-1/2 -z-10 h-96 w-[60rem] -translate-x-1/2 rounded-full bg-brand-500/10 blur-3xl"></div>
+      <div class="container-page">
+        <a href="/templates/shops.html" class="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm text-zinc-300 transition hover:border-brand-400 hover:text-white" aria-label="Geri dön">
+          <i data-icon="arrow-left"></i> Şubeler
+        </a>
+        <h1 class="mt-10 flex justify-center">
+          <img src="/img/logo/{{dir}}.webp" alt="{{label}}" width="597" height="150" class="h-16 w-auto drop-shadow-[0_0_24px_rgba(255,255,255,0.08)] sm:h-20 md:h-24" fetchpriority="high" />
+        </h1>
+
+        <div class="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 md:mt-16 md:gap-4 lg:grid-cols-4 2xl:grid-cols-5" data-gallery aria-label="{{label}}">
+          <!-- @gallery dir="{{dir}}" alt="{{alt}}" -->
+        </div>
+      </div>
+    </main>
+
+    <footer><!-- @include copyright --></footer>
+
+    <dialog
+      data-lightbox
+      aria-label="Büyütülmüş görsel"
+      class="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none bg-ink-950/95 p-0 text-white opacity-0 backdrop-blur-sm transition-opacity duration-300 open:opacity-100 starting:open:opacity-0 backdrop:bg-black/70"
+    >
+      <figure class="flex h-full flex-col">
+        <div class="flex items-center justify-between gap-4 px-4 py-3 sm:px-6">
+          <p class="font-display text-lg tracking-[0.15em] text-zinc-300 tabular-nums" data-lightbox-counter aria-live="polite"></p>
+          <button type="button" class="inline-flex size-12 items-center justify-center rounded-full bg-white/10 text-2xl transition hover:bg-white/20" data-lightbox-close aria-label="Kapat">
+            <i data-icon="x"></i>
+          </button>
+        </div>
+
+        <div class="relative flex min-h-0 flex-1 touch-pan-y items-center justify-center px-2 pb-6 select-none sm:px-20" data-lightbox-stage>
+          <img data-lightbox-image src="data:," alt="" class="max-h-full max-w-full rounded-lg object-contain shadow-2xl shadow-black/60 transition duration-300" draggable="false" />
+          <div class="absolute inset-0 m-auto size-10 animate-spin rounded-full border-2 border-white/20 border-t-brand-400" data-lightbox-spinner hidden></div>
+
+          <button type="button" class="absolute top-1/2 left-2 inline-flex size-12 -translate-y-1/2 items-center justify-center rounded-full bg-black/50 text-2xl backdrop-blur transition hover:bg-brand-500 hover:text-ink-950 sm:left-5 sm:size-14" data-lightbox-prev aria-label="Önceki">
+            <i data-icon="chevron-left"></i>
+          </button>
+          <button type="button" class="absolute top-1/2 right-2 inline-flex size-12 -translate-y-1/2 items-center justify-center rounded-full bg-black/50 text-2xl backdrop-blur transition hover:bg-brand-500 hover:text-ink-950 sm:right-5 sm:size-14" data-lightbox-next aria-label="Sonraki">
+            <i data-icon="chevron-right"></i>
+          </button>
+        </div>
+      </figure>
+    </dialog>

@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+/* ---------- Yazı tipleri (yerel, yalnızca Türkçe için gereken latin + latin-ext) ---------- */
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Oswald Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url("../../node_modules/@fontsource-variable/oswald/files/oswald-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Oswald Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url("../../node_modules/@fontsource-variable/oswald/files/oswald-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------- Tasarım değişkenleri ---------- */
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Oswald Variable", "Oswald", Impact, "Arial Narrow", sans-serif;
+
+  /* Logodaki yeşil (#6ab034) temel alınarak üretilen marka skalası */
+  --color-brand-50: #f3faeb;
+  --color-brand-100: #e3f3d1;
+  --color-brand-200: #c8e7a8;
+  --color-brand-300: #a5d675;
+  --color-brand-400: #86c34b;
+  --color-brand-500: #6ab034;
+  --color-brand-600: #528c27;
+  --color-brand-700: #406b22;
+  --color-brand-800: #36561f;
+  --color-brand-900: #2e491e;
+
+  --color-ink-950: #0b0b0c;
+  --color-ink-900: #121214;
+  --color-ink-800: #1a1a1d;
+  --color-ink-700: #26262a;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-blink: blink 1s steps(2, start) infinite;
+  --animate-kenburns: kenburns 12s ease-out forwards;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes blink {
+    to {
+      visibility: hidden;
+    }
+  }
+  @keyframes kenburns {
+    from {
+      transform: scale(1.12);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+}
+
+/* ---------- Temel ---------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-white font-sans text-[1.0625rem] leading-relaxed text-zinc-700 antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    @apply font-display tracking-wide text-balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    @apply bg-brand-500 text-ink-950;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-400;
+  }
+  .icon {
+    @apply inline-block size-[1em] shrink-0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* ---------- Bileşenler ---------- */
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+  }
+  .section {
+    @apply py-20 md:py-28;
+  }
+
+  .eyebrow {
+    @apply font-display text-sm font-semibold tracking-[0.3em] text-brand-500 uppercase;
+  }
+  .section-title {
+    @apply font-display text-4xl leading-[1.05] font-semibold uppercase sm:text-5xl lg:text-6xl;
+  }
+  .section-lead {
+    @apply mt-4 text-lg text-zinc-500;
+  }
+  .title-bar {
+    @apply mt-5 h-1 w-16 rounded-full bg-brand-500;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full px-7 py-3.5 font-display text-base font-semibold tracking-[0.12em] uppercase transition duration-300 ease-out-expo focus-visible:outline-offset-4 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply bg-brand-500 text-ink-950 shadow-[0_10px_30px_-10px] shadow-brand-500/60 hover:-translate-y-0.5 hover:bg-brand-400 hover:shadow-brand-400/70;
+  }
+  .btn-outline {
+    @apply border-2 border-white/80 text-white hover:border-brand-400 hover:bg-brand-400 hover:text-ink-950;
+  }
+
+  .text-outline {
+    color: transparent;
+    -webkit-text-stroke: 2px var(--color-brand-400);
+  }
+
+  /* Navigasyon bağlantıları */
+  .nav-link {
+    @apply relative py-2 font-display text-[0.95rem] font-medium tracking-[0.14em] text-white/80 uppercase transition-colors hover:text-white;
+  }
+  .nav-link::after {
+    @apply absolute inset-x-0 -bottom-0.5 h-0.5 origin-left scale-x-0 rounded-full bg-brand-400 transition-transform duration-300 ease-out-expo content-[''];
+  }
+  .nav-link:hover::after,
+  .nav-link[aria-current="page"]::after {
+    @apply scale-x-100;
+  }
+  .nav-link[aria-current="page"] {
+    @apply text-white;
+  }
+
+  /* Kaydırınca beliren içerikler */
+  .js .reveal {
+    @apply translate-y-8 opacity-0 transition duration-1000 ease-out-expo;
+  }
+  .js .reveal.is-visible {
+    @apply translate-y-0 opacity-100;
+  }
+
+  /* Sayfa üst görselleri (Hakkımızda, Şubeler, İletişim) */
+  .page-hero {
+    @apply relative isolate flex min-h-[62svh] items-end overflow-hidden bg-ink-950 pt-32 pb-16 text-white md:min-h-[70svh] md:pb-24;
+  }
+  .page-hero > img {
+    @apply absolute inset-0 -z-20 size-full animate-kenburns object-cover;
+  }
+  .page-hero::before {
+    @apply absolute inset-0 -z-10 bg-linear-to-t from-ink-950 via-ink-950/60 to-ink-950/30 content-[''];
+  }
+
+  /* Form alanları (yüzen etiket) */
+  .field {
+    @apply relative;
+  }
+  .field-input {
+    @apply block w-full rounded-xl border border-zinc-300 bg-zinc-50 px-4 pt-6 pb-2.5 text-base text-zinc-900 transition outline-none placeholder:text-transparent focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-500/15;
+  }
+  .field-label {
+    @apply pointer-events-none absolute top-4 left-4 flex origin-left items-center gap-2 text-zinc-500 transition-all duration-200 peer-focus:top-2 peer-focus:text-xs peer-focus:text-brand-600 peer-[:not(:placeholder-shown)]:top-2 peer-[:not(:placeholder-shown)]:text-xs;
+  }
+
+  /* Galeri */
+  .gallery-item {
+    @apply relative block overflow-hidden rounded-xl bg-ink-800 ring-1 ring-white/10 transition duration-500 ease-out-expo hover:-translate-y-1 hover:ring-brand-400/60 focus-visible:ring-2 focus-visible:ring-brand-400;
+  }
+  .gallery-item img {
+    @apply aspect-[3/2] size-full object-cover transition duration-700 ease-out-expo group-hover:scale-105;
+  }
+}

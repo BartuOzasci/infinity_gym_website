@@ -1,0 +1,74 @@
+<a
+  href="#main"
+  class="sr-only z-[60] rounded-full bg-brand-500 px-5 py-3 font-semibold text-ink-950 focus:not-sr-only focus:fixed focus:top-4 focus:left-4"
+  >İçeriğe geç</a
+>
+
+<header data-header class="group/header fixed inset-x-0 top-0 z-50 text-white">
+  <!-- Kaydırınca beliren arka plan (blur'u header yerine burada tutuyoruz ki mobil menü tam ekran kalsın) -->
+  <div
+    aria-hidden="true"
+    class="absolute inset-0 border-b border-transparent transition duration-500 group-data-scrolled/header:border-white/10 group-data-scrolled/header:bg-ink-950/85 group-data-scrolled/header:shadow-2xl group-data-scrolled/header:shadow-black/30 group-data-scrolled/header:backdrop-blur-xl"
+  ></div>
+
+  <nav class="container-page relative z-10 flex h-20 items-center justify-between gap-6" aria-label="Ana menü">
+    <a href="/" class="shrink-0 rounded-md" aria-label="Infinity Gym Ana Sayfa">
+      <img
+        src="/img/logo/infinity-gym-light.webp"
+        alt="Infinity Gym Logo"
+        width="597"
+        height="150"
+        class="h-10 w-auto sm:h-12"
+        fetchpriority="high"
+      />
+    </a>
+
+    <ul class="hidden items-center gap-10 lg:flex">
+      <li><a class="nav-link" data-nav="home" href="/">Ana Sayfa</a></li>
+      <li><a class="nav-link" data-nav="about" href="/templates/about.html">Hakkımızda</a></li>
+      <li><a class="nav-link" data-nav="shops" href="/templates/shops.html">Şubeler</a></li>
+      <li><a class="nav-link" data-nav="contact" href="/templates/contact.html">İletişim</a></li>
+    </ul>
+
+    <div class="flex items-center gap-2">
+      <a href="tel:+905323849326" class="btn btn-primary hidden !px-5 !py-2.5 text-sm xl:inline-flex">
+        <i data-icon="phone" class="text-base"></i>
+        +90 532 384 93 26
+      </a>
+      <button
+        type="button"
+        class="group -mr-2 inline-flex size-12 items-center justify-center rounded-full transition hover:bg-white/10 lg:hidden"
+        data-menu-toggle
+        aria-controls="mobile-menu"
+        aria-expanded="false"
+        aria-label="Menüyü Aç"
+      >
+        <i data-icon="menu" class="text-[1.75rem] group-aria-expanded:hidden"></i>
+        <i data-icon="x" class="hidden text-[1.75rem] group-aria-expanded:block"></i>
+      </button>
+    </div>
+  </nav>
+
+  <div
+    id="mobile-menu"
+    class="fixed inset-0 flex flex-col bg-ink-950/97 px-6 pt-28 pb-10 backdrop-blur-xl lg:hidden"
+    hidden
+  >
+    <ul class="flex flex-col gap-1">
+      <li><a class="block py-3 font-display text-4xl font-semibold tracking-wide uppercase text-white/80 transition hover:text-white aria-[current=page]:text-brand-400" data-nav="home" href="/">Ana Sayfa</a></li>
+      <li><a class="block py-3 font-display text-4xl font-semibold tracking-wide uppercase text-white/80 transition hover:text-white aria-[current=page]:text-brand-400" data-nav="about" href="/templates/about.html">Hakkımızda</a></li>
+      <li><a class="block py-3 font-display text-4xl font-semibold tracking-wide uppercase text-white/80 transition hover:text-white aria-[current=page]:text-brand-400" data-nav="shops" href="/templates/shops.html">Şubeler</a></li>
+      <li><a class="block py-3 font-display text-4xl font-semibold tracking-wide uppercase text-white/80 transition hover:text-white aria-[current=page]:text-brand-400" data-nav="contact" href="/templates/contact.html">İletişim</a></li>
+    </ul>
+    <div class="mt-auto flex flex-col gap-3 border-t border-white/10 pt-8">
+      <a href="tel:+905323849326" class="btn btn-primary w-full">
+        <i data-icon="phone"></i>
+        +90 532 384 93 26
+      </a>
+      <a href="tel:+905325198399" class="btn btn-outline w-full">
+        <i data-icon="phone"></i>
+        +90 532 519 83 99
+      </a>
+    </div>
+  </div>
+</header>
